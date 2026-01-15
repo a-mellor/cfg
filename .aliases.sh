@@ -15,29 +15,39 @@ alias ...='cd ../..'
 alias ....='cd ../../..'
 alias code='cd ~/Documents/code/'
 
-#work
-alias cad='cd ~/Documents/honeycomb/cadlin'
-alias cla='cd ~/Documents/honeycomb/clarence'
-alias dyl='cd ~/Documents/honeycomb/dylan/'
-alias inf='cd ~/Documents/honeycomb/infrastructure/'
-alias jes='cd ~/Documents/honeycomb/jester/'
-alias pla='cd ~/Documents/honeycomb/platform/'
-alias tra='cd ~/Documents/honeycomb/transcend/'
-alias yol='cd ~/Documents/honeycomb/yolanda/'
-alias wal='cd ~/Documents/honeycomb/walter/'
+# docker
+alias dcu="docker compose up -d"
+alias dcd="docker compose down"
 
 # git
 alias g='git'
 alias ga='git add .; and git status'
 alias gap='git add . -p; and git status'
+alias gbr='git branch'
+alias gca='git commit --amend --no-edit'
+alias gcm='git commit -m'
 alias gco='git checkout'
 alias gd='git diff'
+alias gfa='git fetch --all'
+alias gfu='git commit --fixup'
+alias glo='git log --oneline --decorate -10'
 alias gpl='fact && git pull --rebase'
+alias gph='git push'
+alias gphu='git push -u origin'
+alias gphf='git push -f'
+alias grbc='git rebase --continue'
+alias gri='git rebase --interactive --autosquash origin/main'
+alias grm='git rebase -i origin/main'
 alias gs='git status'
-alias glo='git log --oneline --decorate'
-alias gca='git commit --amend --no-edit'
-alias gbr='git branch'
-alias gcm='git commit -m'
+alias gresest=' git reset HEAD~1 --soft'
+alias grsta='git restore --staged'
+alias gus='git reset HEAD~'
+alias main='git checkout main'
+alias wip="git add .; git commit -m 'wip'"
+alias wup='wip'
+alias stash='git stash'
+alias spp='git stash pop'
+alias main='gco main'
 
 # facts
 alias fact="elinks -dump randomfunfacts.com | sed -n '/^| /p' | tr -d \|"
@@ -46,10 +56,16 @@ alias fact="elinks -dump randomfunfacts.com | sed -n '/^| /p' | tr -d \|"
 alias be='bundle exec'
 alias ber='bundle exec rspec'
 alias bi='bundle install'
-alias bes='bundle exec rails s'
-alias bec='bundle exec rails c'
+alias bes='bin/rails server'
+alias bec='bin/rails console'
 alias cop='bundle exec rubocop'
+alias copa='bundle exec rubocop -A'
 alias binr='bin/rspec'
+alias kiq='bundle exec sidekiq'
+
+# lint
+alias lint='bin/rials dev:lint'
+alias lintfix='bin/rails dev:autofix'
 
 # list
 alias l='ls'
@@ -61,5 +77,6 @@ alias lla='ls -lah'
 alias speed='curl -s https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py | python -'
 alias config='/usr/bin/git --git-dir=/Users/alexmellor/.cfg/ --work-tree=/Users/alexmellor'
 
-# MFA shell AWS
-# alias mfa='~/.mfa.sh'
+# kube
+alias kc='kubectl'
+a

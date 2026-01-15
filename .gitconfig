@@ -1,6 +1,5 @@
 [user]
 	name = a-mellor
-	email = alex.mellor@honeycomb.tv
 [core]
 	editor = nvim
 	excludesfile = /Users/alexmellor/.gitignore_global
